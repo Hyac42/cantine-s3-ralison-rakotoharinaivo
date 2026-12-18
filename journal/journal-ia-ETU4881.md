@@ -9,7 +9,7 @@
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-18 15:45 | Claude | créer POST /reserver | **Modifiée.** mettre l'affichage de la page : liste des reservation, dans une fonction `afficherAccueil()`et ajouter la route POST /reservation | Essaie dans le navigateur ave N1-09 |  |
+| 1 | 2026-12-18 15:45 | Claude | créer POST /reserver | **Modifiée.** mettre l'affichage de la page : liste des reservation, dans une fonction `afficherAccueil()`et ajouter la route POST /reservation | Essaie dans le navigateur ave N1-09 | e0a8417 |
 
 
 
