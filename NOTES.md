@@ -5,7 +5,7 @@
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
 | Étudiant A | Ralison Valimbavaka Hyacinth  | ETU4881 | Hyac42 |
-| Étudiant B | Rakotoharinaivo Iriantsoa Princis Prudence | ETU5653 | princis-iriantsoa|
+| Étudiant B | Rakotoharinaivo Iriantsoa Princis Prudence | ETU4653 | princis-iriantsoa|
 
 Adresse du dépôt public : https://github.com/Hyac42/cantine-s3-ralison-rakotoharinaivo
 
