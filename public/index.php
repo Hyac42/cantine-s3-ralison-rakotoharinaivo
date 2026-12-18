@@ -5,6 +5,7 @@ declare(strict_types=1);
 require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
+use App\Disponibilite;
 use App\ValidationSaisie;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
@@ -31,7 +32,7 @@ Flight::route('GET /', function () {
     afficherAccueil(null, 'succes', [], '2026-03-02');
 });
 
-// T1 : enregistrement d'une réservation (sans contrôle pour l'instant).
+// T1 : enregistrement d'une réservation.
 Flight::route('POST /reserver', function () {
     $donnees = Flight::request()->data->getData();
 
@@ -44,10 +45,11 @@ Flight::route('POST /reserver', function () {
 
     $pdo = Database::connexion();
 
-    // Contrôles dans l'ordre : R1, puis R2. Le premier refus s'affiche seul.
+    // Contrôles dans l'ordre : R1, R2, R3, puis R4. Le premier refus s'affiche seul.
     $erreur = ValidationSaisie::verifierR1($client, (string) $couverts, $menu, $pdo)
-        ?? ValidationSaisie::verifierR2($dateDebut, $dateFin);
-    // T3 (B) ajoutera R3 et R4 à la suite, avec le même ??
+        ?? ValidationSaisie::verifierR2($dateDebut, $dateFin)
+        ?? Disponibilite::verifierDelai($dateDebut, $dateJour)
+        ?? Disponibilite::verifierDisponibilite($pdo, (int) trim((string) $couverts), $dateDebut, $dateFin);
 
     if ($erreur !== null) {
         afficherAccueil($erreur, 'erreur', $donnees, $dateJour);
