@@ -88,7 +88,7 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
+1. car le navigateur c'est au niveau client, alors on peut les contourner en modifiant la page avec les outils du navigateur
 2. 
 3. 
 
