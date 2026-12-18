@@ -15,7 +15,7 @@
 | 2026-12-18 15:47 | Clone du dépôt, `composer install`, `php bin/init-db.php`, page affichée | 89bad79 | Page d'accueil affichée | Lecture du premier commit « Projet de départ » en ligne avec Tahina |
 | 2026-12-18 16:46 | Relecture de T1 de Hyacinth (route de réservation) | e0a8417 | N1-09, N1-17 | J'ai signalé `date('Y-m-d')` : la date du jour doit venir du formulaire. Corrigé par Tahina. |
 | 2026-12-18 15:18 | T3 : R3 (délai de 2 jours) et R4 (disponibilité jour par jour), fichier `src/Disponibilite.php` | 830a089 | N1-15, N1-16, N1-17, N1-18, N1-19, N1-20, N1-21 | Relu par Tahina : elle a testé N1-22, qui a échoué |
-| 2026-12-18 16:43 | Relecture de T2 de Tahina (R1 et R2) | c953106 | N1-11 : `2026-02-30` accepté à tort | Remarque transmise à Tahina, corrigée en d1e84c6 |
+| 2026-12-18 16:43 | Relecture de T2 de Hyacinth (R1 et R2) | c953106 | N1-11 : `2026-02-30` accepté à tort | Remarque transmise à Tahina, corrigée en d1e84c6 |
 | 2026-12-18 15:34 | T3 (correction) : les réservations annulées ne comptent plus dans R4 | 71d3e8a | N1-22, N1-18, N1-19 | Tahina a rejoué N1-18 à N1-24 : tous OK |
 | 2026-12-18 14:48 | T4 : jeux d'essai de R1 et R2 sur le code de Tahina | e2c58a4 | N1-01 à N1-14 | Tout réussi après la correction de la date inexistante |
 | 2026-12-18 15:20 | T5 : fonction de calcul du montant (R5, R6, R7), enregistrement, message | 18bf6d0 | N2-01, N2-02, N2-03, N2-04, N2-06, N2-07 | Relu par Tahina : l'arrondi était faux, voir ci-dessous |
